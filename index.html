@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Face Recognition - SMK AD-DA'WAH - Muhammad Riyadi Ilham</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sistem Presensi AI Wajah</h1>
+        <div id="status">Menginisialisasi AI...</div>
+        
+        <div class="controls">
+            <input type="text" id="labelName" placeholder="Ketik Nama di Sini oyyyyy...">
+            <button id="btnRegister">Simpan Wajah</button>
+        </div>
+
+        <div class="video-wrapper">
+            <video id="video" width="640" height="480" autoplay muted></video>
+        </div>
+    </div>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api/dist/face-api.min.js"></script>
+    <script defer src="script.js"></script>
+</body>
+</html>
